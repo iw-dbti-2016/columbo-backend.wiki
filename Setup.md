@@ -1,6 +1,6 @@
 Following are the steps for the project-setup (all commands are run from the root directory):
 
-First of all, make sure Composer, NPM, PHP (don't forget to enable the required extensions), MySQL and Redis are installed on your system. Look at the [Requirements](./Requirements) A Google search can help you, [this guide](https://redislabs.com/blog/redis-on-windows-10/) can help for Redis on windows 10.
+First of all, make sure Composer, NPM, PHP (don't forget to enable the required extensions), MySQL and Redis are installed on your system. Look at the [Requirements](./Requirements). A Google search can help you, [this guide](https://redislabs.com/blog/redis-on-windows-10/) can help for Redis on windows 10.
 
 * Clone this repo onto you local machine and cd into it's directory.
 * Create a `.env` file in the root directory and configure the required keys for this application (pusher, redis queue, mysql credentials). The `.env.example` can be used as an example to fill in the required keys.
@@ -11,7 +11,6 @@ First of all, make sure Composer, NPM, PHP (don't forget to enable the required 
 * Run `php artisan storage:link`
 * Run `php artisan migrate`
 * Run `php artisan jwt:secret` to generate a `JWT_SECRET` in your `.env` (confirm with `yes` when asked to invalidate tokens and override secret key).
-* [Unnecessary] Set up telescope by running `php artisan telescope:install`.
 * Run `npm run dev`
 * Run `php artisan serve`
 * Go to the browser, this application is now live on you machine.
