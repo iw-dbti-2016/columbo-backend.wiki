@@ -3,3 +3,10 @@
   * [Functionalities](./Functionalities)
   * [Requirements](./Requirements)
   * [Setup](./Setup)
+* Flow
+  * [Authentication Flow](./AuthFlow)
+  * [Authentication Flow Clients](./AuthFlowClients)
+* Specifications
+  * [API Response Format](./APIResponseFormat)
+  * [Terminology](./Terminology)
+* [API Reference](./APIReference)
