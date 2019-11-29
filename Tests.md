@@ -4,7 +4,7 @@ There are both unit- and feature-tests available.
 
 ## Unit tests
 
-The unit-tests are mainly used to test the models of the entities in the application. The models define, amongst other things, the relationships between the entities. To test the validitiy of these definitions, and others (scopes, mutators, visibility of fields, casts etc) we use unit-tests. All unit tests for an entity are located in a single file with the name of that entity in the subfolder Unit (e.g. [./tests/Unit/ActionTest.php](https://github.com/iw-dbti-2016/travel-companion-web/blob/master/tests/Unit/ActionTest.php)).
+The unit-tests are mainly used to test the models of the entities in the application. The models define, amongst other things, the relationships between the entities. To test the validity of these definitions, and others (scopes, mutators, visibility of fields, casts etc) we use unit-tests. All unit tests for an entity are located in a single file with the name of that entity in the subfolder Unit (e.g. [./tests/Unit/ActionTest.php](https://github.com/iw-dbti-2016/travel-companion-web/blob/master/tests/Unit/ActionTest.php)).
 
 ## Feature tests
 
