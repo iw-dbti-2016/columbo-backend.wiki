@@ -9,4 +9,5 @@
 * Specifications
   * [API Response Format](./APIResponseFormat)
   * [Terminology](./Terminology)
+* [Tests](./Tests)
 * [API Reference](./APIReference)
