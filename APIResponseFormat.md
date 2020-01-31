@@ -2,6 +2,8 @@
 
 Because this complete application is based around the API, it seems appropriate to define an application-wide JSON-format for all responses.
 
+**We will largely follow the [JSON:API](https://jsonapi.org/format/) guidelines, there might be some custom modifications. Ignore everything further in this document.**
+
 In this section, this format will be defined. **Be aware that updates may occur during development.** At a later stage, this entire section along with other technical definitions (such as the expected auth-flow) will be extracted to a different file, more appropriate for these kinds of discussions (i.e. some sort of documentation).
 
 First of all, an appropriate HTTP statuscode must be included in every response, this statuscode is the start for any connecting instances. The format of the response might change based on the statuscode. We try to keep this to a minimum.
