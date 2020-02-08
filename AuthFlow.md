@@ -2,13 +2,13 @@
 
 This document aims to extensively explain the authentication flow of the TravelCompanion application. This document will go over following points:
 
-* [Overview](https://github.com/iw-dbti-2016/travel-companion-web/wiki/AuthFlow.md#overview)
-* [Home and SPA](https://github.com/iw-dbti-2016/travel-companion-web/wiki/AuthFlow.md#home-and-spa)
-* [Registration](https://github.com/iw-dbti-2016/travel-companion-web/wiki/AuthFlow.md#registration)
-* [Email Verification](https://github.com/iw-dbti-2016/travel-companion-web/wiki/AuthFlow.md#email-verification)
-* [Login](https://github.com/iw-dbti-2016/travel-companion-web/wiki/AuthFlow.md#login)
-* [Password Reset](https://github.com/iw-dbti-2016/travel-companion-web/wiki/AuthFlow.md#password-reset)
-* [Logout](https://github.com/iw-dbti-2016/travel-companion-web/wiki/AuthFlow.md#logout)
+* [Overview](https://github.com/iw-dbti-2016/travel-companion-backend/wiki/AuthFlow.md#overview)
+* [Home and SPA](https://github.com/iw-dbti-2016/travel-companion-backend/wiki/AuthFlow.md#home-and-spa)
+* [Registration](https://github.com/iw-dbti-2016/travel-companion-backend/wiki/AuthFlow.md#registration)
+* [Email Verification](https://github.com/iw-dbti-2016/travel-companion-backend/wiki/AuthFlow.md#email-verification)
+* [Login](https://github.com/iw-dbti-2016/travel-companion-backend/wiki/AuthFlow.md#login)
+* [Password Reset](https://github.com/iw-dbti-2016/travel-companion-backend/wiki/AuthFlow.md#password-reset)
+* [Logout](https://github.com/iw-dbti-2016/travel-companion-backend/wiki/AuthFlow.md#logout)
 
 ## Overview
 

@@ -14,10 +14,11 @@ This document is definitely distict from that one. This document specifies every
 
 ## Contents
 
-* [Routes](https://github.com/iw-dbti-2016/travel-companion-web/wiki/APIReference.md#routes)
+* [Routes](https://github.com/iw-dbti-2016/travel-companion-backend/wiki/APIReference.md#routes)
 * [Trips](https://github.com/iw-dbti-2016/travel-companion-web/wiki/APIReference.md#trips)
-* [Reports](https://github.com/iw-dbti-2016/travel-companion-web/wiki/APIReference.md#reports)
-* [Sections](https://github.com/iw-dbti-2016/travel-companion-web/wiki/APIReference.md#sections)
+* [Trips](https://github.com/iw-dbti-2016/travel-companion-backend/wiki/APIReference.md#trips)
+* [Reports](https://github.com/iw-dbti-2016/travel-companion-backend/wiki/APIReference.md#reports)
+* [Sections](https://github.com/iw-dbti-2016/travel-companion-backend/wiki/APIReference.md#sections)
 
 ## Routes
 

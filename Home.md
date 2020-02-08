@@ -1,4 +1,4 @@
-# TravelCompanion: web
+# TravelCompanion: backend
 
 This is an introduction to the TravelCompanion platform.
 
