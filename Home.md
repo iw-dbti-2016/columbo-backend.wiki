@@ -1,16 +1,16 @@
-# TravelCompanion: backend
+# Columbo: backend
 
-This is an introduction to the TravelCompanion platform.
+This is an introduction to the Columbo platform.
 
 ## Introduction
 
-The TravelCompanion back-end is implemented using the PHP-framework [Laravel](https://www.laravel.com/).
+The Columbo back-end is implemented using the PHP-framework [Laravel](https://www.laravel.com/).
 
 JWT will be used for authentication over the API. Considering there is only a first-party app, JWT seems a good option. The package [JWT-auth](https://github.com/tymondesigns/jwt-auth) is used. In the Setup, the generation of a `JWT_SECRET`-key is included.
 
-~~Front-end will use [Tailwind CSS](https://tailwindcss.com/) and (probably) [Vue.js](https://vuejs.org/). The front-end communicates with the back-end via the back-end api, which is also used by the Android application you can find [here](https://github.com/iw-dbti-2016/travel-companion-app). Both will use the JWT-authentication. Tokens will be stored in the secure storage on android. In Vue, we are currently looking into Vue's JWT options (external packages).~~
+~~Front-end will use [Tailwind CSS](https://tailwindcss.com/) and (probably) [Vue.js](https://vuejs.org/). The front-end communicates with the back-end via the back-end api, which is also used by the Android application you can find [here](https://github.com/iw-dbti-2016/columbo-app). Both will use the JWT-authentication. Tokens will be stored in the secure storage on android. In Vue, we are currently looking into Vue's JWT options (external packages).~~
 
-Front-end will be made using [Flutter](https://flutter.dev/). The front-end can be found in [another repo](https://github.com/iw-dbti-2016/travel-companion-app). Currently, some front-end code has already been written in [Vue.js](https://vuejs.org/) and [Tailwind CSS](https://tailwindcss.com/). This code will still be used untill the flutter-codebase's functionalities superseeds the functionalities of the current front-end. The front-end will **no longer be developed** in this repo.
+Front-end will be made using [Flutter](https://flutter.dev/). The front-end can be found in [another repo](https://github.com/iw-dbti-2016/columbo-app). Currently, some front-end code has already been written in [Vue.js](https://vuejs.org/) and [Tailwind CSS](https://tailwindcss.com/). This code will still be used untill the flutter-codebase's functionalities superseeds the functionalities of the current front-end. The front-end will **no longer be developed** in this repo.
 
 We plan to use following services at some point:
 

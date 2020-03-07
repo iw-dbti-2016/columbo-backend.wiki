@@ -14,11 +14,11 @@ This document is definitely distict from that one. This document specifies every
 
 ## Contents
 
-* [Routes](https://github.com/iw-dbti-2016/travel-companion-backend/wiki/APIReference.md#routes)
-* [Trips](https://github.com/iw-dbti-2016/travel-companion-web/wiki/APIReference.md#trips)
-* [Trips](https://github.com/iw-dbti-2016/travel-companion-backend/wiki/APIReference.md#trips)
-* [Reports](https://github.com/iw-dbti-2016/travel-companion-backend/wiki/APIReference.md#reports)
-* [Sections](https://github.com/iw-dbti-2016/travel-companion-backend/wiki/APIReference.md#sections)
+* [Routes](https://github.com/iw-dbti-2016/columbo-backend/wiki/APIReference.md#routes)
+* [Authentication](https://github.com/iw-dbti-2016/columbo-backend/wiki/APIReference.md#authentication)
+* [Trips](https://github.com/iw-dbti-2016/columbo-backend/wiki/APIReference.md#trips)
+* [Reports](https://github.com/iw-dbti-2016/columbo-backend/wiki/APIReference.md#reports)
+* [Sections](https://github.com/iw-dbti-2016/columbo-backend/wiki/APIReference.md#sections)
 
 ## Routes
 
@@ -171,6 +171,22 @@ TBD, these are not very important and they are some of the last features to impl
 TBD if this is even going to be implemented. In any case it would be the last step.
 
 
+## Authentication
+
+### `POST /api/v1/auth/register`
+
+### `POST /api/v1/auth/login`
+
+### `PATCH /api/v1/auth/refresh`
+
+### `DELETE /api/v1/auth/logout`? (I think not for API?)
+
+### `POST /api/v1/auth/password/email`
+
+### `POST /api/v1/auth/password/email`
+
+### `POST /api/v1/auth/email/resend`
+
 ## Trips
 
 ### `GET /api/v1/trips/:id`
@@ -207,3 +223,16 @@ Returns: (preliminary, this is an example of the format to be used in this docum
 ## Reports
 
 ## Sections
+
+### `POST /api/v1/trips/:id/reports/:id/sections/:id/locations`
+
+## Locations
+## POIs
+## Plans
+## Users
+## Places
+## Payments
+## Documents
+## Links
+## Actions
+## Comments
