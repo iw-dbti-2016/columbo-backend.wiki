@@ -1,9 +1,10 @@
 The requirements to run this back-end are the following (they mostly follow from the Laravel-requirements):
 
-* PHP >= 7.1.3\
-	With following extensions (from the [Laravel Docs page](https://laravel.com/docs/5.8)):
+* PHP >= 7.2.5\
+	With following extensions (from the [Laravel Docs page](https://laravel.com/docs/7.x)):
 	* BCMath PHP Extension
 	* Ctype PHP Extension
+	* Fileinfo PHP Extension
 	* JSON PHP Extension
 	* Mbstring PHP Extension
 	* OpenSSL PHP Extension
