@@ -20,10 +20,11 @@ Following are the steps for the project-setup (all commands are run from the roo
 * Run `docker-compose exec workspace bash` to open the workspace shell.
 * In the workspace shell, run `composer install`.
 
-*Optional for now, problems arise: consider installing npm on your system outside docker to run these commands*
-* In the workspace shell, run `npm install`, not required for now.
+*Optional for now, problems arise: consider installing npm on your system outside docker to run these commands:*
+* In the workspace shell, run `npm install`.
 * Only if you receive errors on the npm installation: try running `npm config set user 0` or opening the shell as `docker-compose exec --user=laradock workspace bash` and installing again.
-* In the workspace shell, run `npm run dev`, not required for now.
+* In the workspace shell, run `npm run dev`.
+
 
 * In the workspace shell, run `php artisan key:generate`.
 * In the workspace shell, run `php artisan storage:link`.
