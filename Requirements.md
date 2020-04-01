@@ -5,8 +5,6 @@ There are two options to run this back-end application, in any case following ap
 Thanks to [Laradock](https://laradock.io/), it is very easy to run laravel and all services it requires in containers.
 The only requirement for this is to have [Docker](https://www.docker.com/) installed on your system.
 
-Not that there are some issue with running npm commands from the docker containers. Therefore it might be a good idea to go ahead and install npm v6.\* on your system and to run the npm commands locally instead of in the container. We will monitor this and update this page if the issue does not occur anymore.
-
 ## Manual
 
 The other option is manual installation of all services, the requirements to run this back-end are the following (they mostly follow from the Laravel-requirements):
