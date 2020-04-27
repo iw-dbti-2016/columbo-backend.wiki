@@ -1,5 +1,7 @@
 # Authentication Flow Clients
 
+_**Work in Progress: will be updated later, outdated now.**_
+
 This document lists the first rough version of the authentication flow to be taken by the client. This document will be updated during development.
 
 ## Registration

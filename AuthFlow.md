@@ -1,5 +1,7 @@
 # Authentication Flow
 
+_**Work in Progress: will be updated later, outdated now.**_
+
 This document aims to extensively explain the authentication flow of the Columbo application. This document will go over following points:
 
 * [Overview](https://github.com/iw-dbti-2016/columbo-backend/wiki/AuthFlow.md#overview)

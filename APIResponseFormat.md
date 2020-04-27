@@ -1,14 +1,14 @@
 # API Response Format
 
-Because this complete application is based around the API, it seems appropriate to define an application-wide JSON-format for all responses.
+_**Work in Progress: will be updated later, outdated now.**_
 
-**We will largely follow the [JSON:API](https://jsonapi.org/format/) guidelines, there might be some custom modifications. Ignore everything further in this document.**
+Because this complete application is based around the API, it seems appropriate to define an application-wide JSON-format for all responses. This format can be encapsulated in the code.
 
-In this section, this format will be defined. **Be aware that updates may occur during development.** At a later stage, this entire section along with other technical definitions (such as the expected auth-flow) will be extracted to a different file, more appropriate for these kinds of discussions (i.e. some sort of documentation).
+In this section, this format will be defined. **Be aware that breaking changes may occur during development.**
 
 First of all, an appropriate HTTP statuscode must be included in every response, this statuscode is the start for any connecting instances. The format of the response might change based on the statuscode. We try to keep this to a minimum.
 
-Generally, the `success`-attribute is required for every response, a `message`-attribute is optional and describes the result or performed action. If the `success`-attribute is `true`, the `data`-attribute is required, though it must not contain anything. When `success` is `false`, data must not be present, and clients may ignore it completely.
+Generally, the `success`-attribute is required for every response, a `message`-attribute is optional and describes the result or performed action in human language. If the `success`-attribute is `true`, the `data`-attribute is required, though it must not contain anything. When `success` is `false`, data must not be present, and clients may ignore it completely.
 
 ## GET single item - 200 (OK)
 
