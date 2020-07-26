@@ -5,6 +5,10 @@ There are two options to run this back-end application, in any case following ap
 Thanks to [Laradock](https://laradock.io/), it is very easy to run laravel and all services it requires in containers.
 The only requirement for this is to have [Docker](https://www.docker.com/) installed on your system.
 
+### VS Code
+
+If you are developing in [Visual Studio Code](https://code.visualstudio.com/), you can run this project even easier by installing the `Remote - Containers` extension (`ms-vscode-remote.remote-containers`).
+
 ## Manual
 
 The other option is manual installation of all services, the requirements to run this back-end are the following (they mostly follow from the Laravel-requirements):

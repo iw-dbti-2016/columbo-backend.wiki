@@ -1,17 +1,51 @@
 Following are the steps for the project-setup (all commands are run from the root directory):
 
-## Docker installation
+This document will go over:
+* Docker installation
+    * Basics
+    * Using VS Code
+    * Using docker stand-alone
+* Manual Installation
+* Troubleshooting
 
-### Basics
+# Docker installation
+
+## Basics
 
 * Clone the repo: `git clone https://www.github.com/iw-dbti-2016/columbo-backend.git`.
 * Navigate into the project-directory: `cd ./columbo-backend`.
 * Clone [Laradock](https://laradock.io/) submodule: `git submodule init && git submodule update`.
 * Copy the `.env.laradock` into the `./laradock` folder: `cp .env.laradock ./laradock/.env`. This is the file that includes all configurations necessary to run the required containers.
 * Create a `.env` file in the root directory and configure the required keys for this application (redis, mysql credentials). The `.env.example` can be used as an example to fill in the required keys. Make sure to keep the mysql host and redis host in `./.env` set to the values in `./.env.example`.
-* [Optionally] For testing add a `.env.testing` with the required keys. Preferably create a new database for testing, because the `RefreshDatabase` trait is used in the PHPUnit tests. More on tests below.
+* [Optionally] For testing add a `.env.testing` with the required keys. Preferably create a new database for testing, because the `RefreshDatabase` trait is used in the PHPUnit tests.
+* Depending on your environment, continue under 'Using VS Code' or 'Using docker stand-alone.'
 
-### Getting up and running
+## Using VS Code
+
+**Every time:**
+* Click the `><` button at the lower left corner and select the 'Reopen in container' option. The container will now start.
+
+**First time only:**
+* Append the `./.env.laradock` configuration to the `./.env` configuration you just created.
+* Open the terminal `View > Terminal`
+* Run `composer install`.
+* Run `yarn install`.
+* Run `yarn run dev`.
+* Run `php artisan key:generate`.
+* Run `php artisan storage:link`.
+* Run `php artisan migrate`.
+* Run `php artisan db:seed`.
+* Run `php artisan telescope:publish`.
+
+**After every pull:**
+* Open the terminal `View > Terminal`
+* Run `composer install`.
+* Run `yarn install`.
+* Run `yarn run dev`.
+
+**You are now ready to go!**
+
+## Using docker stand-alone
 
 **Every time:**
 * Navigate into the [Laradock](https://laradock.io/) folder: `cd ./laradock`.
@@ -43,7 +77,7 @@ Following are the steps for the project-setup (all commands are run from the roo
 
 **You are now ready to go!**
 
-## Manual
+# Manual installation
 
 First of all, make sure Composer, NPM, PHP (don't forget to enable the required extensions), MySQL and Redis are installed on your system. Look at the [Requirements](./Requirements). A Google search can help you, [this guide](https://redislabs.com/blog/redis-on-windows-10/) can help for Redis on windows 10.
 
@@ -70,3 +104,6 @@ Following are the steps for running the tests:
 
 * Make sure you have a `.env.testing`-file in the root directory (next to the `.env`-file). This file can be identical to `.env` with the distinction that there should be a different database for running the tests. Our PHPUnit-tests use the `RefreshDatabase` trait extensively. This will refresh the database after each test. Refreshing the application database is not desirable, hence the seperate database.
 * From the root directory, run `./vendor/phpunit/phpunit/phpunit`. This will run all tests. To filter to specific tests or files, use the `--filter` option.
+
+# Troubleshooting
+
