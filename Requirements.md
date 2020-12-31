@@ -2,12 +2,13 @@ There are two options to run this back-end application, in any case following ap
 
 ## Docker
 
-Thanks to [Laradock](https://laradock.io/), it is very easy to run laravel and all services it requires in containers.
-The only requirement for this is to have [Docker](https://www.docker.com/) installed on your system.
+For docker, this project uses Laravel Sail. It is very easy to run Laravel and all services it requires in containers.
+The only requirement for this is to have [Docker](https://www.docker.com/) installed on your system. 
+Windows users have to run docker with WSL2 and clone the repo inside their WSL distro due to [filesystem issues](https://github.com/microsoft/WSL/issues/4197) when using the windows FS in WSL. Be sure to enable WSL in the Docker Dashboard and under Settings > Resources > WSL Integration enable your WSL distro.
 
 ### VS Code
 
-If you are developing in [Visual Studio Code](https://code.visualstudio.com/), you can run this project even easier by installing the `Remote - Containers` extension (`ms-vscode-remote.remote-containers`).
+If you are developing in [Visual Studio Code](https://code.visualstudio.com/), you can run everything in WSL right from the editor using the [Remote Development](https://marketplace.visualstudio.com/items?itemName=ms-vscode-remote.vscode-remote-extensionpack) extension.
 
 ## Manual
 

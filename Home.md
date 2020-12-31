@@ -8,7 +8,7 @@ The Columbo back-end is implemented using the PHP-framework [Laravel](https://ww
 
 Authentication is handled by the laravel platform in combination with the [Laravel Sanctum](https://github.com/laravel/sanctum) package. This package makes authentication for both a SPA and API easy, so it can be used for both the SPA and the authentication in the app, which of course consumes the API.
 
-Front-end will be made using [Flutter](https://flutter.dev/). The front-end can be found in [another repo](https://github.com/iw-dbti-2016/columbo-app). Currently, some front-end code has already been written in [Vue.js](https://vuejs.org/) and [Tailwind CSS](https://tailwindcss.com/). This code will still be worked on untill the flutter-codebase's functionalities superseeds the functionalities of the current front-end. Maybe at a later stage we will decide to keep the Flutter codebase for use on mobile platforms and use the SPA in the browser, therefore it might come in handy to have this available at this point. It is also an easier way to do some quick prototyping on the API.
+Front-end will be made using [Flutter](https://flutter.dev/). The front-end can be found in [another repo](https://github.com/iw-dbti-2016/columbo-app). Currently, some front-end code has already been written in [Vue.js](https://vuejs.org/) and [Tailwind CSS](https://tailwindcss.com/). This code will still be worked on until the Flutter-codebase's functionalities superseeds the functionalities of the current front-end. Maybe at a later stage we will decide to keep the Flutter codebase for use on mobile platforms and use the SPA in the browser, therefore it might come in handy to have this available at this point.
 
 We plan to use following services at some point:
 

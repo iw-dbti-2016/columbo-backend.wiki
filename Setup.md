@@ -3,83 +3,65 @@ Following are the steps for the project-setup (all commands are run from the roo
 This document will go over:
 * Docker installation
     * Basics
-    * Using VS Code
-    * Using docker stand-alone
+    * Using Laravel Sail
 * Manual Installation
 * Troubleshooting
 
 # Docker installation
 
+Look at the [requirements](./Requirements) to run this back-end before running this. Windows users **have** to use WSL2.
+
 ## Basics
 
-* Clone the repo: `git clone https://www.github.com/iw-dbti-2016/columbo-backend.git`.
+* Clone the repo: `git clone https://www.github.com/iw-dbti-2016/columbo-backend.git` **INSIDE WSL!**.
 * Navigate into the project-directory: `cd ./columbo-backend`.
-* Clone [Laradock](https://laradock.io/) submodule: `git submodule init && git submodule update`.
-* Copy the `.env.laradock` into the `./laradock` folder: `cp .env.laradock ./laradock/.env`. This is the file that includes all configurations necessary to run the required containers.
 * Create a `.env` file in the root directory and configure the required keys for this application (redis, mysql credentials). The `.env.example` can be used as an example to fill in the required keys. Make sure to keep the mysql host and redis host in `./.env` set to the values in `./.env.example`.
 * [Optionally] For testing add a `.env.testing` with the required keys. Preferably create a new database for testing, because the `RefreshDatabase` trait is used in the PHPUnit tests.
-* Depending on your environment, continue under 'Using VS Code' or 'Using docker stand-alone.'
+* Run the following script to install the composer dependencies (including laravel sail):
 
-## Using VS Code
+```
+docker run --rm \
+    -v $(pwd):/opt \
+    -w /opt \
+    laravelsail/php80-composer:latest \
+    composer install
+```
 
-**Every time:**
-* Click the `><` button at the lower left corner and select the 'Reopen in container' option. The container will now start.
-
-**First time only:**
-* Append the `./.env.laradock` configuration to the `./.env` configuration you just created.
-* Open the terminal `View > Terminal`
-* Run `composer install`.
-* Run `yarn install`.
-* Run `yarn run dev`.
-* Run `php artisan key:generate`.
-* Run `php artisan storage:link`.
-* Run `php artisan migrate`.
-* Run `php artisan db:seed`.
-* Run `php artisan telescope:publish`.
-
-**After every pull:**
-* Open the terminal `View > Terminal`
-* Run `composer install`.
-* Run `yarn install`.
-* Run `yarn run dev`.
-
-**You are now ready to go!**
-
-## Using docker stand-alone
+## Using Laravel Sail
 
 **Every time:**
-* Navigate into the [Laradock](https://laradock.io/) folder: `cd ./laradock`.
-* Run `docker-compose up -d nginx mysql phpmyadmin redis workspace`.
+* [VS Code] Click the `><` button at the lower left corner and select the 'Reopen folder in WSL' option. WSL will be connected to VS Code.
+* [VS Code] Open the terminal `View > Terminal`.
+* Run `source .commands`. This file holds an alias to the sail executable.
+* Run `sail up -d`.
 
 **First time only:**
-* Run `docker-compose exec workspace bash` to open the workspace shell (you might need `winpty docker-compose exec workspace bash` on windows).
-* In the workspace shell, run `composer install`.
-* In the workspace shell, run `yarn install`.
-* In the workspace shell, run `yarn run dev`.
-* In the workspace shell, run `php artisan key:generate`.
-* In the workspace shell, run `php artisan storage:link`.
-* Navigate to `localhost:4040` in your browser and log in with server: `mysql`, username and password both `root`.
-* Create a database with the name as defined in your .env-file, default is `columbo`.
-* In the workspace shell, run `php artisan migrate`.
-* In the workspace shell, run `php artisan db:seed`.
-* In the workspace shell, run `php artisan telescope:publish`.
-* In the workspace shell, run `exit` to leave the shell.
+* Run `sail composer install`.
+* Run `sail npm install`.
+* Run `sail npm run dev`.
+* Run `sail artisan key:generate`.
+* Run `sail artisan storage:link`.
+* Run `sail artisan migrate`.
+* Run `sail artisan db:seed`.
+* Run `sail artisan telescope:publish`.
 
 **After every pull:**
-* Run `docker-compose exec workspace bash` to open the workspace shell (you might need `winpty docker-compose exec workspace bash` on windows).
-* In the workspace shell, run `composer install`.
-* In the workspace shell, run `yarn install`.
-* In the workspace shell, run `yarn run dev`.
+* Run `sail composer install`.
+* Run `sail npm install`.
+* Run `sail npm run dev`.
 
 **Always usable:**
-* All other artisan commands can be run from within the workspace shell: `docker-compose exec workspace bash` (or `winpty docker-compose exec workspace bash`), use `exit` to leave the shell.
-* Run `docker-compose stop` to stop the containers before shutting down your machine or when you want the server down.
+* All commands can be run from the shell, which is accessible by running `sail shell`.
+* Run `sail down` to stop the system.
+* Running tests is possible by running `sail test`.
 
-**You are now ready to go!**
+**You are now ready to go, go to http://localhost:80/ !**
 
 # Manual installation
 
 First of all, make sure Composer, NPM, PHP (don't forget to enable the required extensions), MySQL and Redis are installed on your system. Look at the [Requirements](./Requirements). A Google search can help you, [this guide](https://redislabs.com/blog/redis-on-windows-10/) can help for Redis on windows 10.
+
+Note that using Docker (see above) is recommended. The instructions below are not closely maintained, those for docker are.
 
 * Clone this repo: `git clone https://www.github.com/iw-dbti-2016/columbo-backend.git`.
 * Navigate into the project directory: `cd ./columbo-backend`.
@@ -104,6 +86,3 @@ Following are the steps for running the tests:
 
 * Make sure you have a `.env.testing`-file in the root directory (next to the `.env`-file). This file can be identical to `.env` with the distinction that there should be a different database for running the tests. Our PHPUnit-tests use the `RefreshDatabase` trait extensively. This will refresh the database after each test. Refreshing the application database is not desirable, hence the seperate database.
 * From the root directory, run `./vendor/phpunit/phpunit/phpunit`. This will run all tests. To filter to specific tests or files, use the `--filter` option.
-
-# Troubleshooting
-
